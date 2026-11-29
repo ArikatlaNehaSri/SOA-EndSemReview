@@ -1,0 +1,16 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: records-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/edupulse
+    username: edupulse
+    password: edupulse_dev_password
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false

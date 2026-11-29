@@ -1,0 +1,25 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: attendance-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/edupulse
+    username: edupulse
+    password: edupulse_dev_password
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
